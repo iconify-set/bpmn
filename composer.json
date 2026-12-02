@@ -1,0 +1,25 @@
+{
+    "name": "iconify-set/bpmn",
+    "description": "BPMN from Iconify: a PHP enum of every icon name, plus the set's Iconify JSON data.",
+    "type": "iconify-set",
+    "keywords": [
+        "iconify",
+        "icons",
+        "enum",
+        "bpmn"
+    ],
+    "homepage": "https://github.com/abetwothree/iconify-sets",
+    "license": "OFL-1.1",
+    "support": {
+        "issues": "https://github.com/abetwothree/iconify-sets/issues",
+        "source": "https://github.com/iconify-set/bpmn"
+    },
+    "require": {
+        "php": "^8.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "IconifySet\\": "src/"
+        }
+    }
+}
